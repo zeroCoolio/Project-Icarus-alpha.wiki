@@ -1,0 +1,1 @@
+Faraday cage would be the basis of a defense from an EMP attack. 
