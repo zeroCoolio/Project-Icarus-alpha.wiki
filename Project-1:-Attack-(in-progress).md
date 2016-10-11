@@ -2,5 +2,6 @@ The most eminent attack a drone operator might face when it comes to EMP Rifles 
 
 
 -source: 
+
 https://en.wikipedia.org/wiki/Directed-energy_weapon
 https://en.wikipedia.org/wiki/Cavity_magnetron
